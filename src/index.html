@@ -82,13 +82,13 @@
   <div class="flex min-h-screen flex-col">
 
     <!-- Header -->
-    <header class="sticky top-0 z-40 border-b border-neutral-200 bg-white/90 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
-      <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
+    <header id="site-header" class="sticky top-0 z-40 border-b border-neutral-200 bg-white/90 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
+      <div class="header-row1 mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
 
         <!-- Logo -->
         <a href="#top" class="flex items-center gap-2.5">
-          <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="h-14 w-14 dark:hidden" />
-          <img src="logos/800x800_without_bg_white.png" alt="Cyklo Janský - logo" width="800" height="800" class="hidden h-14 w-14 dark:block" />
+          <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="site-logo h-14 w-14 dark:hidden" />
+          <img src="logos/800x800_without_bg_white.png" alt="Cyklo Janský - logo" width="800" height="800" class="site-logo hidden h-14 w-14 dark:block" />
           <span class="text-lg font-semibold tracking-tight">Cyklo Janský</span>
         </a>
 
@@ -159,24 +159,28 @@
         </div>
       </div>
 
-      <nav class="flex items-center justify-center gap-8 border-t border-neutral-200 py-2 dark:border-neutral-800 md:hidden">
-        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#kontakt">
-          Kontakt
-        </a>
-        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#sluzby">
-          Služby
-        </a>
-        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#ke-stazeni">
-          Ke stažení
-        </a>
-      </nav>
+      <div class="mobile-subnav-wrap md:hidden">
+        <div class="mobile-subnav-inner">
+          <nav class="flex items-center justify-center gap-8 border-t border-neutral-200 py-2 dark:border-neutral-800">
+            <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#kontakt">
+              Kontakt
+            </a>
+            <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#sluzby">
+              Služby
+            </a>
+            <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#ke-stazeni">
+              Ke stažení
+            </a>
+          </nav>
+        </div>
+      </div>
     </header>
 
     <main class="flex-1">
 
       <!-- Hero -->
       <section id="top" class="scroll-mt-24 border-b border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-900">
-        <div class="mx-auto max-w-5xl px-4 py-16 text-center md:py-24">
+        <div class="mx-auto max-w-5xl px-4 pt-6 pb-16 text-center md:pb-24">
           <img src="logos/800x800_without_bg.png" alt="" width="800" height="800"
             class="mx-auto mb-6 h-32 w-32 opacity-90 dark:hidden md:h-64 md:w-64" />
           <img src="logos/800x800_without_bg_white.png" alt="" width="800" height="800"

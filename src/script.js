@@ -96,4 +96,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
         updateActiveOption(localStorage.getItem('theme') || 'system');
     }
+
+    const site_header = document.getElementById('site-header');
+    if (site_header) {
+        const SCROLL_THRESHOLD = 12;
+
+        function updateHeaderScrollState() {
+            site_header.classList.toggle('is-scrolled', window.scrollY > SCROLL_THRESHOLD);
+        }
+
+        updateHeaderScrollState();
+        window.addEventListener('scroll', updateHeaderScrollState, { passive: true });
+    }
 });

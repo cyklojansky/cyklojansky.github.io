@@ -1,3 +1,35 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.header-row1 {
+  transition: padding 0.2s ease;
+}
+
+.site-logo {
+  transition: height 0.2s ease, width 0.2s ease;
+}
+
+#site-header.is-scrolled .header-row1 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+#site-header.is-scrolled .site-logo {
+  height: 2.25rem;
+  width: 2.25rem;
+}
+
+.mobile-subnav-wrap {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.2s ease;
+}
+
+.mobile-subnav-inner {
+  overflow: hidden;
+}
+
+#site-header.is-scrolled .mobile-subnav-wrap {
+  grid-template-rows: 0fr;
+}
