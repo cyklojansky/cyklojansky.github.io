@@ -106,6 +106,16 @@
         </nav>
 
         <div class="flex items-center gap-3">
+          <!-- Mobile call/mail icons -->
+          <a href="tel:+420724586699" aria-label="Zavolat"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-600 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400 md:hidden">
+            <i class="fa fa-phone text-sm"></i>
+          </a>
+          <a href="mailto:cyklojansky@gmail.com" aria-label="Napsat e-mail"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-600 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400 md:hidden">
+            <i class="fa fa-envelope text-sm"></i>
+          </a>
+
           <!-- Theme switcher -->
           <div class="relative" id="theme-switcher">
             <button type="button" id="theme-toggle-btn" aria-haspopup="true" aria-expanded="false"
@@ -149,31 +159,17 @@
         </div>
       </div>
 
-      <div class="flex flex-col gap-3 border-t border-neutral-200 py-3 dark:border-neutral-800 md:hidden">
-        <nav class="flex items-center justify-center gap-6">
-          <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#kontakt">
-            Kontakt
-          </a>
-          <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#sluzby">
-            Služby
-          </a>
-          <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#ke-stazeni">
-            Ke stažení
-          </a>
-        </nav>
-        <div class="flex items-center gap-2 px-4">
-          <a href="tel:+420724586699"
-            class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700">
-            <i class="fa fa-phone text-xs"></i>
-            Zavolat
-          </a>
-          <a href="mailto:cyklojansky@gmail.com"
-            class="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-neutral-300 px-4 py-2 text-sm font-semibold text-neutral-700 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400">
-            <i class="fa fa-envelope text-xs"></i>
-            Napsat
-          </a>
-        </div>
-      </div>
+      <nav class="flex items-center justify-center gap-8 border-t border-neutral-200 py-2 dark:border-neutral-800 md:hidden">
+        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#kontakt">
+          Kontakt
+        </a>
+        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#sluzby">
+          Služby
+        </a>
+        <a class="text-sm font-medium text-neutral-600 dark:text-neutral-300" href="#ke-stazeni">
+          Ke stažení
+        </a>
+      </nav>
     </header>
 
     <main class="flex-1">
