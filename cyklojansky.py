@@ -9,7 +9,7 @@ def compile_tailwind():
     try:
         # Assuming that your Tailwind CSS file is `./src/tailwind.css`
         # and you want to output to `./build/tailwind.css`.
-        command = "npx tailwindcss -i css/style.css -o build/style.css"
+        command = "npx tailwindcss -i css/style.css -o build/style.css --minify"
         process = subprocess.Popen(command, shell=True, stdout=subprocess.PIPE)
         process.wait()
         print("Command executed successfully. Exit code:", process.returncode)

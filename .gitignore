@@ -6,3 +6,6 @@ not-used/
 src/products/*xlsx
 src/products/*txt
 src/products/*csv
+
+docs/superpowers/
+.worktrees/

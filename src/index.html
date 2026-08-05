@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="cs">
 
 <head>
   <meta charset="UTF-8" />
@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="style.css" />
   <title>Cyklo Janský Trutnov - vše kolem kol</title>
   <link rel="icon" type="image/x-icon" href="logos/500x500_lightgray_rounded_3.png" />
+  <link rel="apple-touch-icon" href="logos/500x500_lightgray_rounded_3.png" />
+  <link rel="canonical" href="https://www.cyklojansky.cz/" />
+  <meta name="theme-color" content="#ffffff" />
   <!-- Meta description (important for SEO) -->
   <meta name="description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol. Rychlá a kvalitní práce.">
   
@@ -40,6 +43,12 @@
   "name": "Cyklo Janský Trutnov",
   "url": "https://www.cyklojansky.cz/",
   "telephone": "+420724586699",
+  "image": "https://www.cyklojansky.cz/logos/800x800_without_bg.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Trutnov",
+    "addressCountry": "CZ"
+  },
   "areaServed": {
     "@type": "Place",
     "name": "Trutnov a okolí"
@@ -69,17 +78,12 @@
 
           <!-- Logo -->
           <div class="flex items-center gap-3">
-            <img src="logos/800x800_without_bg.png" alt="" class="w-24" />
+            <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="w-24" />
             <span class="text-2xl font-bold">Cyklo Janský</span>
           </div>
 
           <!-- Menu -->
           <nav class="hidden items-center gap-4 md:flex">
-
-            <!--
-            <a class="text-sm font-medium hover:underline" href="#">
-              Home
-            </a> -->
             <a class="text-base font-bold hover:underline" href="#kontakt">
               Kontakt
             </a>
@@ -148,7 +152,8 @@
               <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
                 Vítáme v týmu nového zaměstnance <b>Teddy Velo</b>
               </p>
-              <img src="assets/teddy.png" alt="" class="mt-1 mx-2 rounded-md large-view cursor-pointer w-48">
+              <img src="assets/teddy.webp" alt="Teddy Velo, nový zaměstnanec" width="480" height="700" loading="lazy"
+                class="mt-1 mx-2 rounded-md large-view cursor-pointer w-48">
             </div>
 
             <div class="px-5">
@@ -156,9 +161,6 @@
               <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
                 Nové aktualizované stránky.
               </p>
-              <!--
-                <img src="assets/temp.png" alt="" class="mt-1 mx-2 rounded-md large-view cursor-pointer">
-                -->
             </div>
 
           </div>
@@ -182,9 +184,11 @@
               <p class="mt-2 md:px-9 text-sm max-md:px-5 ">
                 Frézování dosedacích ploch vidlic, rámů a adaptérů pro brzdové třmeny standardu IS, PM a FM</p>
             </div>
-            <img src="assets/frézování-ploch-1.webp" alt=""
+            <img src="assets/frézování-ploch-1.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 1"
+              width="900" height="769" loading="lazy"
               class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
-            <img src="assets/frézování-ploch-2.webp" alt=""
+            <img src="assets/frézování-ploch-2.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 2"
+              width="900" height="601" loading="lazy"
               class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
           </div>
 
@@ -194,7 +198,8 @@
               <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Voskování řetězů</p>
               <p class="mt-2 md:px-9 text-sm max-md:px-5"> Voskování řetězů teplým voskem systémem Silca</p>
             </div>
-            <img src="assets/voskovaci-system-silca.webp" alt=""
+            <img src="assets/voskovaci-system-silca.webp" alt="Voskovací systém Silca pro voskování řetězů"
+              width="771" height="863" loading="lazy"
               class="large-view cursor-pointer md:h-56 md:rounded-l-md max-md:mt-3 max-md:rounded-b-md" />
           </div>
 
@@ -208,56 +213,8 @@
               <p class="mt-2 md:px-8 text-sm font-bold max-md:mt-3 max-md:text-center">Seznam servisních prací není
                 konečný a bude se nadále rozšiřovat dle možností cyklodílny.</p>
             </div>
-
-            <!--
-          <div class="grid grid-cols-2 gap-2">
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy vidlic</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 ">
-                  Velký i malý servis, údržba a oprava vzduchových a pružinuvých vidlic např. RockShox, SR SunTour a
-                  další dle domluvy.</p>
-              </div>
-            </div>
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy střžených závitů</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-
           </div>
-
-          <div class="grid grid-cols-1 gap-2">
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Rovnání koncovek hliníkových rámů</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Přestavba kol</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "></p>
-              </div>
-            </div>
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Pomoc s výběrem nového kola</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-            
-          </div>
-          -->
-
-
-
-          </div>
+        </div>
       </section>
 
       <!-- Downloads -->
@@ -290,32 +247,6 @@
               </svg>
             </div>
           </a>
-          <!--
-          <a class="flex flex-row bg-muted items-center rounded-md p-4 border-2"
-            href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.txt" download>
-            <div class="flex items-center gap-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-8 w-8">
-                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
-                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
-              </svg>
-              <div>
-                <h4 class="text-base font-medium">Nabídka náhradních dílů - txt verze</h4>
-                <p class="text-muted-foreground text-xs">seznam-náhradního-spotřebního-materiálu.txt</p>
-              </div>
-            </div>
-            <div class="ml-auto inline-flex h-10 w-10 items-center justify-center">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-5 w-5">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" x2="12" y1="15" y2="3"></line>
-              </svg>
-            </div>
-          </a>
-          -->
         </div>
       </section>
 
