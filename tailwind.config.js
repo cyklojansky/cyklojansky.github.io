@@ -10,7 +10,11 @@ module.exports = {
 
   darkMode: "media", // or 'false' or 'class'
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+    },
   },
   plugins: [
     require('preline/plugin'),

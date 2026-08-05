@@ -4,10 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-  
+
   <link rel="stylesheet" href="style.css" />
   <title>Cyklo Janský Trutnov - vše kolem kol</title>
   <link rel="icon" type="image/x-icon" href="logos/500x500_lightgray_rounded_3.png" />
@@ -16,10 +19,10 @@
   <meta name="theme-color" content="#ffffff" />
   <!-- Meta description (important for SEO) -->
   <meta name="description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol. Rychlá a kvalitní práce.">
-  
+
   <!-- Keywords (not as important anymore, but doesn’t hurt) -->
   <meta name="keywords" content="cykloservis Trutnov, oprava kol, servis jízdních kol, cyklomechanik, elektrokola, servis kol">
-  
+
   <!-- Author -->
   <meta name="author" content="Cyklo Janský Trutnov">
 
@@ -28,14 +31,14 @@
   <meta property="og:description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.cyklojansky.cz/">
-  <meta property="og:image" content="https://www.cyklojansky.cz/logos/800x800_without_bg.png"> <!-- replace with logo/photo -->
+  <meta property="og:image" content="https://www.cyklojansky.cz/logos/800x800_without_bg.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cyklo Janský Trutnov - Vše kolem kol">
   <meta name="twitter:description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.">
   <meta name="twitter:image" content="https://www.cyklojansky.cz/logos/800x800_without_bg.png">
-    <!-- Structured Data (Local Business JSON-LD) -->
+  <!-- Structured Data (Local Business JSON-LD) -->
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -57,7 +60,7 @@
   </script>
 </head>
 
-<body>
+<body class="bg-white text-gray-900 font-sans antialiased">
   <script src="script.js"></script>
 
   <!-- Image view -->
@@ -72,189 +75,237 @@
   <div class="flex min-h-screen flex-col">
 
     <!-- Header -->
-    <header class="bg-white border-b px-4 py-1">
-      <div class="container flex flex-col mx-auto">
-        <div class="container mx-auto flex max-w-5xl items-center justify-center md:justify-between">
+    <header class="sticky top-0 z-40 border-b border-gray-200 bg-white/90 backdrop-blur">
+      <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
 
-          <!-- Logo -->
-          <div class="flex items-center gap-3">
-            <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="w-24" />
-            <span class="text-2xl font-bold">Cyklo Janský</span>
-          </div>
+        <!-- Logo -->
+        <a href="#top" class="flex items-center gap-2.5">
+          <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="h-10 w-10" />
+          <span class="text-lg font-semibold tracking-tight">Cyklo Janský</span>
+        </a>
 
-          <!-- Menu -->
-          <nav class="hidden items-center gap-4 md:flex">
-            <a class="text-base font-bold hover:underline" href="#kontakt">
-              Kontakt
-            </a>
-            <a class="text-base font-bold hover:underline" href="#sluzby">
-              Služby
-            </a>
-            <a class="text-base font-bold hover:underline" href="#ke-stazeni">
-              Ke stažení
-            </a>
-          </nav>
+        <!-- Menu -->
+        <nav class="hidden items-center gap-8 md:flex">
+          <a class="text-sm font-medium text-gray-600 transition-colors hover:text-blue-600" href="#kontakt">
+            Kontakt
+          </a>
+          <a class="text-sm font-medium text-gray-600 transition-colors hover:text-blue-600" href="#sluzby">
+            Služby
+          </a>
+          <a class="text-sm font-medium text-gray-600 transition-colors hover:text-blue-600" href="#ke-stazeni">
+            Ke stažení
+          </a>
+        </nav>
 
-        </div>
+        <a href="tel:+420724586699"
+          class="hidden items-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700 md:inline-flex">
+          <i class="fa fa-phone text-xs"></i>
+          Zavolat
+        </a>
       </div>
 
-      <nav class="md:hidden flex flex-row items-center justify-center gap-10 py-2 border-t">
-        <a class="text-base font-bold hover:underline text-center" href="#kontakt">
+      <nav class="flex items-center justify-center gap-8 border-t border-gray-200 py-2 md:hidden">
+        <a class="text-sm font-medium text-gray-600" href="#kontakt">
           Kontakt
         </a>
-        <a class="text-base font-bold hover:underline text-center" href="#sluzby">
+        <a class="text-sm font-medium text-gray-600" href="#sluzby">
           Služby
         </a>
-        <a class="text-base font-bold hover:underline text-center" href="#ke-stazeni">
+        <a class="text-sm font-medium text-gray-600" href="#ke-stazeni">
           Ke stažení
         </a>
       </nav>
     </header>
 
-    <!-- Main -->
-    <main class="container mx-auto grid max-w-5xl flex-1 gap-12 px-4 py-12">
+    <main class="flex-1">
 
-      <div class="grid md:grid-cols-2 grid-cols-1 gap-12">
-
-        <!-- Kontakt -->
-        <section id="kontakt">
-          <h2 class="mb-4 text-2xl font-bold">Kontakt</h2>
-          <div class="space-y-2 pl-5">
-            <div class="flex items-center gap-2">
-              <i class="fa fa-envelope text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">cyklojansky@gmail.com</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-solid fa-location-dot text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">Trutnov</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-brands fa-facebook-f text-xl w-6 text-center"></i>
-              <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank"
-                class="text-base text-muted-foreground hover:underline cursor-pointer">
-                Cyklo Janský
-              </a>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa fa-phone text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">+420 724 586 699</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- Novinky -->
-        <section id="news">
-          <h2 class="mb-4 text-2xl font-bold">Novinky</h2>
-          <div class="flex flex-col space-y-4">
-
-            <div class="px-5">
-              <h4 class="text-lg font-bold">2. září 2025</h4>
-              <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
-                Vítáme v týmu nového zaměstnance <b>Teddy Velo</b>
-              </p>
-              <img src="assets/teddy.webp" alt="Teddy Velo, nový zaměstnanec" width="480" height="700" loading="lazy"
-                class="mt-1 mx-2 rounded-md large-view cursor-pointer w-48">
-            </div>
-
-            <div class="px-5">
-              <h4 class="text-lg font-bold">30. července 2024</h4>
-              <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
-                Nové aktualizované stránky.
-              </p>
-            </div>
-
-          </div>
-        </section>
-      </div>
-
-      <!-- Služby -->
-      <section id="sluzby">
-        <h2 class="mb-4 text-2xl font-bold">Služby</h2>
-        <p class="pl-5 mb-4">
-          Nabízíme všechny běžné servisní práce spojené s údržbou kol, mazáním, seřizováním a opravami.
-          Kromě základní péče nabízíme také individuální přístup a splnění vašich specifických požadavků.
-        </p>
-        <div class="flex flex-col pl-5 gap-2">
-
-          <!-- Frézování -->
-          <div class="flex md:flex-row flex-col border-2 rounded-[8px]">
-            <div class="my-auto">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Frézování dosedacích ploch pro brzdové
-                třmeny</p>
-              <p class="mt-2 md:px-9 text-sm max-md:px-5 ">
-                Frézování dosedacích ploch vidlic, rámů a adaptérů pro brzdové třmeny standardu IS, PM a FM</p>
-            </div>
-            <img src="assets/frézování-ploch-1.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 1"
-              width="900" height="769" loading="lazy"
-              class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
-            <img src="assets/frézování-ploch-2.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 2"
-              width="900" height="601" loading="lazy"
-              class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
-          </div>
-
-          <!-- Voskování -->
-          <div class="flex md:flex-row-reverse flex-col border-2 rounded-[8px]">
-            <div class="my-auto md:mr-auto">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Voskování řetězů</p>
-              <p class="mt-2 md:px-9 text-sm max-md:px-5"> Voskování řetězů teplým voskem systémem Silca</p>
-            </div>
-            <img src="assets/voskovaci-system-silca.webp" alt="Voskovací systém Silca pro voskování řetězů"
-              width="771" height="863" loading="lazy"
-              class="large-view cursor-pointer md:h-56 md:rounded-l-md max-md:mt-3 max-md:rounded-b-md" />
-          </div>
-
-          <!-- Další -->
-          <div class="flex md:flex-row flex-col border-2 rounded-md py-4">
-            <div class="my-auto grid grid-cols-1 gap-4">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Pomoc s výběrem nového kola</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Přestavba kol</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Rovnání koncovek hliníkových rámů</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy stržených závitů</p>
-              <p class="mt-2 md:px-8 text-sm font-bold max-md:mt-3 max-md:text-center">Seznam servisních prací není
-                konečný a bude se nadále rozšiřovat dle možností cyklodílny.</p>
-            </div>
+      <!-- Hero -->
+      <section id="top" class="border-b border-gray-200 bg-gray-50">
+        <div class="mx-auto max-w-5xl px-4 py-16 text-center md:py-24">
+          <img src="logos/800x800_without_bg.png" alt="" width="800" height="800"
+            class="mx-auto mb-6 h-20 w-20 opacity-90" />
+          <p class="text-sm font-semibold uppercase tracking-widest text-blue-600">Cykloservis Trutnov</p>
+          <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900 md:text-5xl">Vše kolem kol</h1>
+          <p class="mx-auto mt-4 max-w-xl text-base text-gray-600">
+            Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.
+            Rychlá a kvalitní práce.
+          </p>
+          <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <a href="tel:+420724586699"
+              class="inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700">
+              <i class="fa fa-phone"></i>
+              +420 724 586 699
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank"
+              class="inline-flex items-center gap-2 rounded-full border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-blue-600 hover:text-blue-600">
+              <i class="fa-brands fa-facebook-f"></i>
+              Sledujte nás na Facebooku
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- Downloads -->
-      <section id="ke-stazeni">
+      <div class="mx-auto max-w-5xl space-y-20 px-4 py-16">
 
-        <h2 class="mb-4 text-2xl font-bold">Ke stažení</h2>
-        <div class="ml-5 grid md:grid-cols-2 grid-cols-1 gap-4">
+        <div class="grid gap-6 md:grid-cols-2">
 
-          <a class="flex flex-row bg-muted items-center rounded-[8px] p-4 border-2"
-            href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.zip" download>
-            <div class="flex items-center gap-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-8 w-8">
-                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
-                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
-              </svg>
-              <div>
-                <h4 class="text-base font-medium">Nabídka náhradního spotřebního materiálu</h4>
-                <p class="text-muted-foreground text-xs">seznam-náhradního-spotřebního-materiálu.zip</p>
+          <!-- Kontakt -->
+          <section id="kontakt" class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
+            <h2 class="mb-5 text-xl font-semibold text-gray-900">Kontakt</h2>
+            <div class="space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                  <i class="fa fa-envelope"></i>
+                </span>
+                <span class="text-sm text-gray-600">cyklojansky@gmail.com</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <span class="text-sm text-gray-600">Trutnov</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </span>
+                <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank"
+                  class="text-sm text-gray-600 hover:text-blue-600 hover:underline">
+                  Cyklo Janský
+                </a>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                  <i class="fa fa-phone"></i>
+                </span>
+                <span class="text-sm text-gray-600">+420 724 586 699</span>
               </div>
             </div>
-            <div class="ml-auto inline-flex h-10 w-10 items-center justify-center">
+          </section>
+
+          <!-- Novinky -->
+          <section id="news" class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm md:p-8">
+            <h2 class="mb-5 text-xl font-semibold text-gray-900">Novinky</h2>
+            <div class="space-y-6">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">2. září 2025</p>
+                <p class="mt-1 text-sm text-gray-600">
+                  Vítáme v týmu nového zaměstnance <span class="font-semibold text-gray-900">Teddy Velo</span>
+                </p>
+                <img src="assets/teddy.webp" alt="Teddy Velo, nový zaměstnanec" width="480" height="700" loading="lazy"
+                  class="large-view mt-3 w-32 cursor-pointer rounded-lg ring-1 ring-gray-200">
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">30. července 2024</p>
+                <p class="mt-1 text-sm text-gray-600">
+                  Nové aktualizované stránky.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Služby -->
+        <section id="sluzby">
+          <h2 class="text-2xl font-bold text-gray-900">Služby</h2>
+          <p class="mt-3 max-w-3xl text-gray-600">
+            Nabízíme všechny běžné servisní práce spojené s údržbou kol, mazáním, seřizováním a opravami.
+            Kromě základní péče nabízíme také individuální přístup a splnění vašich specifických požadavků.
+          </p>
+
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+
+            <!-- Frézování -->
+            <div class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+              <div class="grid grid-cols-2 gap-px bg-gray-100">
+                <img src="assets/frézování-ploch-1.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 1"
+                  width="900" height="769" loading="lazy"
+                  class="large-view h-32 w-full cursor-pointer object-cover" />
+                <img src="assets/frézování-ploch-2.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 2"
+                  width="900" height="601" loading="lazy"
+                  class="large-view h-32 w-full cursor-pointer object-cover" />
+              </div>
+              <div class="p-5">
+                <h3 class="font-semibold text-gray-900">Frézování dosedacích ploch pro brzdové třmeny</h3>
+                <p class="mt-2 text-sm text-gray-600">
+                  Frézování dosedacích ploch vidlic, rámů a adaptérů pro brzdové třmeny standardu IS, PM a FM
+                </p>
+              </div>
+            </div>
+
+            <!-- Voskování -->
+            <div class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+              <img src="assets/voskovaci-system-silca.webp" alt="Voskovací systém Silca pro voskování řetězů"
+                width="771" height="863" loading="lazy" class="large-view h-40 w-full cursor-pointer object-cover" />
+              <div class="p-5">
+                <h3 class="font-semibold text-gray-900">Voskování řetězů</h3>
+                <p class="mt-2 text-sm text-gray-600">Voskování řetězů teplým voskem systémem Silca</p>
+              </div>
+            </div>
+
+            <!-- Další -->
+            <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-gray-900">Další servisní práce</h3>
+              <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                <li class="flex items-start gap-2">
+                  <i class="fa fa-check mt-0.5 text-blue-600"></i>
+                  Pomoc s výběrem nového kola
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="fa fa-check mt-0.5 text-blue-600"></i>
+                  Přestavba kol
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="fa fa-check mt-0.5 text-blue-600"></i>
+                  Rovnání koncovek hliníkových rámů
+                </li>
+                <li class="flex items-start gap-2">
+                  <i class="fa fa-check mt-0.5 text-blue-600"></i>
+                  Opravy stržených závitů
+                </li>
+              </ul>
+              <p class="mt-4 text-xs text-gray-500">
+                Seznam servisních prací není konečný a bude se nadále rozšiřovat dle možností cyklodílny.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Downloads -->
+        <section id="ke-stazeni">
+          <h2 class="text-2xl font-bold text-gray-900">Ke stažení</h2>
+          <div class="mt-6">
+            <a class="flex max-w-md items-center gap-4 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-colors hover:border-blue-300"
+              href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.zip" download>
+              <span class="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="h-6 w-6">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                  <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                </svg>
+              </span>
+              <div class="flex-1">
+                <h3 class="text-sm font-semibold text-gray-900">Nabídka náhradního spotřebního materiálu</h3>
+                <p class="text-xs text-gray-500">seznam-náhradního-spotřebního-materiálu.zip</p>
+              </div>
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-5 w-5">
+                class="h-5 w-5 flex-none text-gray-400">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" x2="12" y1="15" y2="3"></line>
               </svg>
-            </div>
-          </a>
-        </div>
-      </section>
+            </a>
+          </div>
+        </section>
 
+      </div>
     </main>
 
-    <footer class="bg-muted border-t py-6">
+    <footer class="border-t border-gray-200 bg-gray-50 py-8">
       <div
-        class="text-muted-foreground container mx-auto max-w-5xl flex-col justify-center gap-5 px-4 text-center text-sm md:flex md:flex-row md:items-center">
+        class="mx-auto max-w-5xl space-y-1 px-4 text-center text-xs text-gray-500 md:flex md:items-center md:justify-center md:gap-4 md:space-y-0">
         <p>© 2025 Cyklo Janský</p>
         <p>IČ: 46472096</p>
         <p>Fyzická osoba zapsaná v živnostenském rejstříku.</p>
