@@ -99,13 +99,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const site_header = document.getElementById('site-header');
     if (site_header) {
-        const SCROLL_THRESHOLD = 12;
+        const ENTER_THRESHOLD = 40;
+        const EXIT_THRESHOLD = 10;
+        let ticking = false;
 
         function updateHeaderScrollState() {
-            site_header.classList.toggle('is-scrolled', window.scrollY > SCROLL_THRESHOLD);
+            const is_scrolled = site_header.classList.contains('is-scrolled');
+            if (!is_scrolled && window.scrollY > ENTER_THRESHOLD) {
+                site_header.classList.add('is-scrolled');
+            } else if (is_scrolled && window.scrollY <= EXIT_THRESHOLD) {
+                site_header.classList.remove('is-scrolled');
+            }
+            ticking = false;
         }
 
         updateHeaderScrollState();
-        window.addEventListener('scroll', updateHeaderScrollState, { passive: true });
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                window.requestAnimationFrame(updateHeaderScrollState);
+                ticking = true;
+            }
+        }, { passive: true });
     }
 });

@@ -19,17 +19,3 @@
   height: 2.25rem;
   width: 2.25rem;
 }
-
-.mobile-subnav-wrap {
-  display: grid;
-  grid-template-rows: 1fr;
-  transition: grid-template-rows 0.2s ease;
-}
-
-.mobile-subnav-inner {
-  overflow: hidden;
-}
-
-#site-header.is-scrolled .mobile-subnav-wrap {
-  grid-template-rows: 0fr;
-}
