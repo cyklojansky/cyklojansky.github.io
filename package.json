@@ -5,8 +5,19 @@
     "repository": "git@github.com:cyklojansky/cyklojansky.github.io.git",
     "author": "cyyklojansky",
     "license": "MIT",
+    "scripts": {
+        "build": "python3 cyklojansky.py",
+        "watch:build": "nodemon --watch src --watch css --ext html,js,css --exec \"npm run build\"",
+        "serve": "browser-sync start --server build --files build/**/* --no-notify",
+        "dev": "concurrently -k -n build,serve -c blue,green \"npm:watch:build\" \"npm:serve\""
+    },
     "dependencies": {
         "preline": "^1.8.0",
         "tailwindcss": "^3.3.2"
+    },
+    "devDependencies": {
+        "browser-sync": "^3.0.2",
+        "concurrently": "^9.1.0",
+        "nodemon": "^3.1.7"
     }
 }
