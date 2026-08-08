@@ -9,3 +9,4 @@ src/products/*csv
 
 docs/superpowers/
 .worktrees/
+.playwright-mcp
