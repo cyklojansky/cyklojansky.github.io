@@ -1,22 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="cs" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-  
-  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      var stored = localStorage.getItem('theme') || 'system';
+      var isDark = stored === 'dark' || (stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.classList.toggle('dark', isDark);
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css" />
   <title>Cyklo Janský Trutnov - vše kolem kol</title>
-  <link rel="icon" type="image/x-icon" href="logos/500x500_lightgray_rounded_3.png" />
+  <link rel="icon" type="image/png" href="/logos/500x500_lightgray_rounded_3.png" />
+  <link rel="apple-touch-icon" href="/logos/500x500_lightgray_rounded_3.png" />
+  <link rel="canonical" href="https://cyklojansky.cz/" />
+  <meta name="theme-color" content="#ffffff" />
   <!-- Meta description (important for SEO) -->
   <meta name="description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol. Rychlá a kvalitní práce.">
-  
-  <!-- Keywords (not as important anymore, but doesn’t hurt) -->
+
+  <meta name="robots" content="index, follow">
   <meta name="keywords" content="cykloservis Trutnov, oprava kol, servis jízdních kol, cyklomechanik, elektrokola, servis kol">
-  
+
   <!-- Author -->
   <meta name="author" content="Cyklo Janský Trutnov">
 
@@ -24,22 +30,32 @@
   <meta property="og:title" content="Cyklo Janský Trutnov - Vše kolem kol">
   <meta property="og:description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.cyklojansky.cz/">
-  <meta property="og:image" content="https://www.cyklojansky.cz/logos/800x800_without_bg.png"> <!-- replace with logo/photo -->
+  <meta property="og:url" content="https://cyklojansky.cz/">
+  <meta property="og:image" content="https://cyklojansky.cz/logos/800x800_without_bg.png">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Cyklo Janský Trutnov - Vše kolem kol">
   <meta name="twitter:description" content="Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.">
-  <meta name="twitter:image" content="https://www.cyklojansky.cz/logos/800x800_without_bg.png">
-    <!-- Structured Data (Local Business JSON-LD) -->
+  <meta name="twitter:image" content="https://cyklojansky.cz/logos/800x800_without_bg.png">
+  <!-- Structured Data (Local Business JSON-LD) -->
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Cyklo Janský Trutnov",
-  "url": "https://www.cyklojansky.cz/",
+  "legalName": "Petr Janský",
+  "taxID": "46472096",
+  "url": "https://cyklojansky.cz/",
   "telephone": "+420724586699",
+  "email": "cyklojansky@gmail.com",
+  "sameAs": ["https://www.facebook.com/profile.php?id=100089009593043"],
+  "image": "https://cyklojansky.cz/logos/800x800_without_bg.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Trutnov",
+    "addressCountry": "CZ"
+  },
   "areaServed": {
     "@type": "Place",
     "name": "Trutnov a okolí"
@@ -48,8 +64,8 @@
   </script>
 </head>
 
-<body>
-  <script src="script.js"></script>
+<body class="bg-white text-neutral-900 font-sans antialiased dark:bg-neutral-950 dark:text-neutral-100">
+  <script src="/script.js"></script>
 
   <!-- Image view -->
 
@@ -63,273 +79,332 @@
   <div class="flex min-h-screen flex-col">
 
     <!-- Header -->
-    <header class="bg-white border-b px-4 py-1">
-      <div class="container flex flex-col mx-auto">
-        <div class="container mx-auto flex max-w-5xl items-center justify-center md:justify-between">
+    <header id="site-header" class="sticky top-0 z-40 border-b border-neutral-200 bg-white/90 backdrop-blur dark:border-neutral-800 dark:bg-neutral-950/90">
+      <div class="header-row1 mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
 
-          <!-- Logo -->
-          <div class="flex items-center gap-3">
-            <img src="logos/800x800_without_bg.png" alt="" class="w-24" />
-            <span class="text-2xl font-bold">Cyklo Janský</span>
+        <!-- Logo -->
+        <a href="#top" class="flex items-center gap-2.5">
+          <img src="logos/800x800_without_bg.png" alt="Cyklo Janský - logo" width="800" height="800" class="site-logo h-14 w-14 dark:hidden" />
+          <img src="logos/800x800_without_bg_white.png" alt="Cyklo Janský - logo" width="800" height="800" class="site-logo hidden h-14 w-14 dark:block" />
+          <span class="text-lg font-semibold tracking-tight">Cyklo Janský</span>
+        </a>
+
+        <!-- Menu -->
+        <nav class="hidden items-center gap-8 md:flex">
+          <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400" href="#kontakt">
+            Kontakt
+          </a>
+          <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400" href="#sluzby">
+            Služby
+          </a>
+          <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400" href="#ke-stazeni">
+            Ke stažení
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- Mobile call/mail icons -->
+          <a href="tel:+420724586699" aria-label="Zavolat"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-600 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400 md:hidden">
+            <svg class="icon text-sm" aria-hidden="true"><use href="/icons.svg#phone"></use></svg>
+          </a>
+          <a href="mailto:cyklojansky@gmail.com" aria-label="Napsat e-mail"
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-600 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400 md:hidden">
+            <svg class="icon text-sm" aria-hidden="true"><use href="/icons.svg#envelope"></use></svg>
+          </a>
+
+          <a href="tel:+420724586699"
+            class="hidden items-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700 md:inline-flex">
+            <svg class="icon text-xs" aria-hidden="true"><use href="/icons.svg#phone"></use></svg>
+            Zavolat
+          </a>
+          <a href="mailto:cyklojansky@gmail.com"
+            class="hidden items-center gap-2 rounded-full border border-neutral-300 px-4 py-2 text-sm font-semibold text-neutral-700 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400 md:inline-flex">
+            <svg class="icon text-xs" aria-hidden="true"><use href="/icons.svg#envelope"></use></svg>
+            Napsat
+          </a>
+
+          <!-- Theme switcher -->
+          <div class="relative" id="theme-switcher">
+            <button type="button" id="theme-toggle-btn" aria-haspopup="true" aria-expanded="false"
+              class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-600 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400">
+              <svg class="icon text-sm" aria-hidden="true"><use href="/icons.svg#circle-half-stroke"></use></svg>
+              <span class="sr-only">Přepnout motiv</span>
+            </button>
+            <div id="theme-menu" role="menu"
+              class="hidden absolute right-0 mt-2 w-40 overflow-hidden rounded-xl border border-neutral-200 bg-white py-1 shadow-lg dark:border-neutral-700 dark:bg-neutral-900">
+              <button type="button" data-theme="light" role="menuitemradio"
+                class="theme-option flex w-full items-center gap-2 px-3 py-2 text-sm text-neutral-700 hover:bg-neutral-50 dark:text-neutral-200 dark:hover:bg-neutral-800">
+                <svg class="icon w-4 text-center" aria-hidden="true"><use href="/icons.svg#sun"></use></svg>
+                Světlý
+                <svg class="icon theme-check ml-auto hidden text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+              </button>
+              <button type="button" data-theme="dark" role="menuitemradio"
+                class="theme-option flex w-full items-center gap-2 px-3 py-2 text-sm text-neutral-700 hover:bg-neutral-50 dark:text-neutral-200 dark:hover:bg-neutral-800">
+                <svg class="icon w-4 text-center" aria-hidden="true"><use href="/icons.svg#moon"></use></svg>
+                Tmavý
+                <svg class="icon theme-check ml-auto hidden text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+              </button>
+              <button type="button" data-theme="system" role="menuitemradio"
+                class="theme-option flex w-full items-center gap-2 px-3 py-2 text-sm text-neutral-700 hover:bg-neutral-50 dark:text-neutral-200 dark:hover:bg-neutral-800">
+                <svg class="icon w-4 text-center" aria-hidden="true"><use href="/icons.svg#desktop"></use></svg>
+                Automatický
+                <svg class="icon theme-check ml-auto hidden text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+              </button>
+            </div>
           </div>
-
-          <!-- Menu -->
-          <nav class="hidden items-center gap-4 md:flex">
-
-            <!--
-            <a class="text-sm font-medium hover:underline" href="#">
-              Home
-            </a> -->
-            <a class="text-base font-bold hover:underline" href="#kontakt">
-              Kontakt
-            </a>
-            <a class="text-base font-bold hover:underline" href="#sluzby">
-              Služby
-            </a>
-            <a class="text-base font-bold hover:underline" href="#ke-stazeni">
-              Ke stažení
-            </a>
-          </nav>
-
         </div>
       </div>
 
-      <nav class="md:hidden flex flex-row items-center justify-center gap-10 py-2 border-t">
-        <a class="text-base font-bold hover:underline text-center" href="#kontakt">
+      <nav class="flex items-center justify-center gap-8 border-t border-neutral-200 py-4 dark:border-neutral-800 md:hidden">
+        <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400"
+          href="#kontakt">
           Kontakt
         </a>
-        <a class="text-base font-bold hover:underline text-center" href="#sluzby">
+        <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400"
+          href="#sluzby">
           Služby
         </a>
-        <a class="text-base font-bold hover:underline text-center" href="#ke-stazeni">
+        <a class="text-sm font-medium text-neutral-600 transition-colors hover:text-blue-600 dark:text-neutral-300 dark:hover:text-blue-400"
+          href="#ke-stazeni">
           Ke stažení
         </a>
       </nav>
     </header>
 
-    <!-- Main -->
-    <main class="container mx-auto grid max-w-5xl flex-1 gap-12 px-4 py-12">
+    <main class="flex-1">
 
-      <div class="grid md:grid-cols-2 grid-cols-1 gap-12">
-
-        <!-- Kontakt -->
-        <section id="kontakt">
-          <h2 class="mb-4 text-2xl font-bold">Kontakt</h2>
-          <div class="space-y-2 pl-5">
-            <div class="flex items-center gap-2">
-              <i class="fa fa-envelope text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">cyklojansky@gmail.com</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-solid fa-location-dot text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">Trutnov</span>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa-brands fa-facebook-f text-xl w-6 text-center"></i>
-              <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank"
-                class="text-base text-muted-foreground hover:underline cursor-pointer">
-                Cyklo Janský
-              </a>
-            </div>
-            <div class="flex items-center gap-2">
-              <i class="fa fa-phone text-xl w-6 text-center"></i>
-              <span class="text-base text-muted-foreground">+420 724 586 699</span>
-            </div>
+      <!-- Hero -->
+      <section id="top" class="scroll-mt-36 md:scroll-mt-24 border-b border-neutral-200 bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-900">
+        <div class="mx-auto max-w-5xl px-4 pt-6 pb-16 text-center md:pb-24">
+          <img src="logos/800x800_without_bg.png" alt="" width="800" height="800"
+            class="mx-auto mb-6 h-32 w-32 opacity-90 dark:hidden md:h-64 md:w-64" />
+          <img src="logos/800x800_without_bg_white.png" alt="" width="800" height="800"
+            class="mx-auto mb-6 hidden h-32 w-32 opacity-90 dark:block md:h-64 md:w-64" />
+          <p class="text-sm font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400">Cyklo Janský Trutnov</p>
+          <h1 class="mt-3 text-4xl font-bold tracking-tight text-neutral-900 dark:text-neutral-100 md:text-5xl">Vše kolem kol</h1>
+          <p class="mx-auto mt-4 max-w-xl text-base text-neutral-600 dark:text-neutral-400">
+            Profesionální cykloservis v Trutnově. Opravy, údržba a servis jízdních kol i elektrokol.
+            Rychlá a kvalitní práce.
+          </p>
+          <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <a href="tel:+420724586699"
+              class="inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700">
+              <svg class="icon" aria-hidden="true"><use href="/icons.svg#phone"></use></svg>
+              +420 724 586 699
+            </a>
+            <a href="mailto:cyklojansky@gmail.com"
+              class="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-6 py-3 text-sm font-semibold text-neutral-700 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400">
+              <svg class="icon" aria-hidden="true"><use href="/icons.svg#envelope"></use></svg>
+              cyklojansky@gmail.com
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank" rel="noopener"
+              class="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-6 py-3 text-sm font-semibold text-neutral-700 transition-colors hover:border-blue-600 hover:text-blue-600 dark:border-neutral-700 dark:text-neutral-300 dark:hover:border-blue-400 dark:hover:text-blue-400">
+              <svg class="icon" aria-hidden="true"><use href="/icons.svg#facebook-f"></use></svg>
+              Sledujte nás na Facebooku
+            </a>
           </div>
-        </section>
-
-        <!-- Novinky -->
-        <section id="news">
-          <h2 class="mb-4 text-2xl font-bold">Novinky</h2>
-          <div class="flex flex-col space-y-4">
-
-            <div class="px-5">
-              <h4 class="text-lg font-bold">2. září 2025</h4>
-              <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
-                Vítáme v týmu nového zaměstnance <b>Teddy Velo</b>
-              </p>
-              <img src="assets/teddy.png" alt="" class="mt-1 mx-2 rounded-md large-view cursor-pointer w-48">
-            </div>
-
-            <div class="px-5">
-              <h4 class="text-lg font-bold">30. července 2024</h4>
-              <p class="mt-1 mx-2 mtext-sm text-muted-foreground">
-                Nové aktualizované stránky.
-              </p>
-              <!--
-                <img src="assets/temp.png" alt="" class="mt-1 mx-2 rounded-md large-view cursor-pointer">
-                -->
-            </div>
-
-          </div>
-        </section>
-      </div>
-
-      <!-- Služby -->
-      <section id="sluzby">
-        <h2 class="mb-4 text-2xl font-bold">Služby</h2>
-        <p class="pl-5 mb-4">
-          Nabízíme všechny běžné servisní práce spojené s údržbou kol, mazáním, seřizováním a opravami.
-          Kromě základní péče nabízíme také individuální přístup a splnění vašich specifických požadavků.
-        </p>
-        <div class="flex flex-col pl-5 gap-2">
-
-          <!-- Frézování -->
-          <div class="flex md:flex-row flex-col border-2 rounded-[8px]">
-            <div class="my-auto">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Frézování dosedacích ploch pro brzdové
-                třmeny</p>
-              <p class="mt-2 md:px-9 text-sm max-md:px-5 ">
-                Frézování dosedacích ploch vidlic, rámů a adaptérů pro brzdové třmeny standardu IS, PM a FM</p>
-            </div>
-            <img src="assets/frézování-ploch-1.webp" alt=""
-              class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
-            <img src="assets/frézování-ploch-2.webp" alt=""
-              class="large-view cursor-pointer md:ml-auto md:h-56 md:rounded-r-md max-md:mt-3 max-md:rounded-b-md" />
-          </div>
-
-          <!-- Voskování -->
-          <div class="flex md:flex-row-reverse flex-col border-2 rounded-[8px]">
-            <div class="my-auto md:mr-auto">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Voskování řetězů</p>
-              <p class="mt-2 md:px-9 text-sm max-md:px-5"> Voskování řetězů teplým voskem systémem Silca</p>
-            </div>
-            <img src="assets/voskovaci-system-silca.webp" alt=""
-              class="large-view cursor-pointer md:h-56 md:rounded-l-md max-md:mt-3 max-md:rounded-b-md" />
-          </div>
-
-          <!-- Další -->
-          <div class="flex md:flex-row flex-col border-2 rounded-md py-4">
-            <div class="my-auto grid grid-cols-1 gap-4">
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Pomoc s výběrem nového kola</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Přestavba kol</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Rovnání koncovek hliníkových rámů</p>
-              <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy stržených závitů</p>
-              <p class="mt-2 md:px-8 text-sm font-bold max-md:mt-3 max-md:text-center">Seznam servisních prací není
-                konečný a bude se nadále rozšiřovat dle možností cyklodílny.</p>
-            </div>
-
-            <!--
-          <div class="grid grid-cols-2 gap-2">
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy vidlic</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 ">
-                  Velký i malý servis, údržba a oprava vzduchových a pružinuvých vidlic např. RockShox, SR SunTour a
-                  další dle domluvy.</p>
-              </div>
-            </div>
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Opravy střžených závitů</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="grid grid-cols-1 gap-2">
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Rovnání koncovek hliníkových rámů</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Přestavba kol</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "></p>
-              </div>
-            </div>
-
-            <div class="flex md:flex-row flex-col border-2 rounded-[8px] py-4">
-              <div class="my-auto">
-                <p class="md:px-8 text-lg font-bold max-md:mt-3 max-md:text-center">Pomoc s výběrem nového kola</p>
-                <p class="mt-2 md:px-9 text-sm max-md:px-5 "> </p>
-              </div>
-            </div>
-            
-          </div>
-          -->
-
-
-
-          </div>
-      </section>
-
-      <!-- Downloads -->
-      <section id="ke-stazeni">
-
-        <h2 class="mb-4 text-2xl font-bold">Ke stažení</h2>
-        <div class="ml-5 grid md:grid-cols-2 grid-cols-1 gap-4">
-
-          <a class="flex flex-row bg-muted items-center rounded-[8px] p-4 border-2"
-            href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.zip" download>
-            <div class="flex items-center gap-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-8 w-8">
-                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
-                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
-              </svg>
-              <div>
-                <h4 class="text-base font-medium">Nabídka náhradního spotřebního materiálu</h4>
-                <p class="text-muted-foreground text-xs">seznam-náhradního-spotřebního-materiálu.zip</p>
-              </div>
-            </div>
-            <div class="ml-auto inline-flex h-10 w-10 items-center justify-center">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-5 w-5">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" x2="12" y1="15" y2="3"></line>
-              </svg>
-            </div>
-          </a>
-          <!--
-          <a class="flex flex-row bg-muted items-center rounded-md p-4 border-2"
-            href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.txt" download>
-            <div class="flex items-center gap-4">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-8 w-8">
-                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
-                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
-              </svg>
-              <div>
-                <h4 class="text-base font-medium">Nabídka náhradních dílů - txt verze</h4>
-                <p class="text-muted-foreground text-xs">seznam-náhradního-spotřebního-materiálu.txt</p>
-              </div>
-            </div>
-            <div class="ml-auto inline-flex h-10 w-10 items-center justify-center">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                class="text-muted-foreground h-5 w-5">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" x2="12" y1="15" y2="3"></line>
-              </svg>
-            </div>
-          </a>
-          -->
         </div>
       </section>
 
+      <div class="mx-auto max-w-5xl space-y-20 px-4 py-16">
+
+        <div class="grid gap-6 md:grid-cols-2">
+
+          <!-- Kontakt -->
+          <section id="kontakt" class="scroll-mt-36 md:scroll-mt-24 rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900 md:p-8">
+            <h2 class="mb-5 text-xl font-semibold text-neutral-900 dark:text-neutral-100">Kontakt</h2>
+            <div class="space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-600 dark:bg-blue-500/10 dark:text-blue-400">
+                  <svg class="icon" aria-hidden="true"><use href="/icons.svg#envelope"></use></svg>
+                </span>
+                <a href="mailto:cyklojansky@gmail.com"
+                  class="text-base font-medium text-neutral-700 hover:text-blue-600 hover:underline dark:text-neutral-300 dark:hover:text-blue-400">
+                  cyklojansky@gmail.com
+                </a>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-600 dark:bg-blue-500/10 dark:text-blue-400">
+                  <svg class="icon" aria-hidden="true"><use href="/icons.svg#location-dot"></use></svg>
+                </span>
+                <span class="text-base font-medium text-neutral-700 dark:text-neutral-300">Trutnov</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-600 dark:bg-blue-500/10 dark:text-blue-400">
+                  <svg class="icon" aria-hidden="true"><use href="/icons.svg#facebook-f"></use></svg>
+                </span>
+                <a href="https://www.facebook.com/profile.php?id=100089009593043" target="_blank" rel="noopener"
+                  class="text-base font-medium text-neutral-700 hover:text-blue-600 hover:underline dark:text-neutral-300 dark:hover:text-blue-400">
+                  Cyklo Janský
+                </a>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-600 dark:bg-blue-500/10 dark:text-blue-400">
+                  <svg class="icon" aria-hidden="true"><use href="/icons.svg#phone"></use></svg>
+                </span>
+                <a href="tel:+420724586699"
+                  class="text-base font-medium text-neutral-700 hover:text-blue-600 hover:underline dark:text-neutral-300 dark:hover:text-blue-400">
+                  +420 724 586 699
+                </a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Novinky -->
+          <section id="news" class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900 md:p-8">
+            <h2 class="mb-5 text-xl font-semibold text-neutral-900 dark:text-neutral-100">Novinky</h2>
+            <div class="space-y-6">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600 dark:text-blue-400">5. srpna 2026</p>
+                <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+                  Nový, ještě lepší web.
+                </p>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600 dark:text-blue-400">2. září 2025</p>
+                <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+                  Vítáme v týmu nového zaměstnance <span class="font-semibold text-neutral-900 dark:text-neutral-100">Teddy Velo</span>
+                </p>
+                <img src="assets/teddy.webp" alt="Teddy Velo, nový zaměstnanec" width="480" height="700" loading="lazy"
+                  class="large-view mt-3 w-32 cursor-pointer rounded-lg ring-1 ring-neutral-200 dark:ring-neutral-700">
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600 dark:text-blue-400">30. července 2024</p>
+                <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+                  Nové aktualizované stránky.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Služby -->
+        <section id="sluzby" class="scroll-mt-36 md:scroll-mt-24">
+          <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Služby</h2>
+          <p class="mt-3 max-w-3xl text-neutral-600 dark:text-neutral-400">
+            Nabízíme všechny běžné servisní práce spojené s údržbou kol, mazáním, seřizováním a opravami.
+            Kromě základní péče nabízíme také individuální přístup a splnění vašich specifických požadavků.
+          </p>
+
+          <div class="mt-8 grid gap-6 md:grid-cols-3">
+
+            <!-- Frézování -->
+            <div class="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+              <div class="grid grid-cols-2 gap-px bg-neutral-100 dark:bg-neutral-800">
+                <img src="assets/frézování-ploch-1.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 1"
+                  width="900" height="769" loading="lazy"
+                  class="large-view h-32 w-full cursor-pointer object-cover" />
+                <img src="assets/frézování-ploch-2.webp" alt="Frézování dosedací plochy pro brzdový třmen - detail 2"
+                  width="900" height="601" loading="lazy"
+                  class="large-view h-32 w-full cursor-pointer object-cover" />
+              </div>
+              <div class="p-5">
+                <h3 class="font-semibold text-neutral-900 dark:text-neutral-100">Frézování dosedacích ploch pro brzdové třmeny</h3>
+                <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+                  Frézování dosedacích ploch vidlic, rámů a adaptérů pro brzdové třmeny standardu IS, PM a FM
+                </p>
+              </div>
+            </div>
+
+            <!-- Voskování -->
+            <div class="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+              <img src="assets/voskovaci-system-silca.webp" alt="Voskovací systém Silca pro voskování řetězů"
+                width="771" height="863" loading="lazy" class="large-view h-40 w-full cursor-pointer object-cover" />
+              <div class="p-5">
+                <h3 class="font-semibold text-neutral-900 dark:text-neutral-100">Voskování řetězů</h3>
+                <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">Voskování řetězů teplým voskem systémem Silca</p>
+              </div>
+            </div>
+
+            <!-- Další -->
+            <div class="rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+              <h3 class="font-semibold text-neutral-900 dark:text-neutral-100">Další servisní práce</h3>
+              <ul class="mt-3 space-y-2 text-sm text-neutral-600 dark:text-neutral-400">
+                <li class="flex items-start gap-2">
+                  <svg class="icon mt-0.5 text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+                  Pomoc s výběrem nového kola
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="icon mt-0.5 text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+                  Přestavba kol
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="icon mt-0.5 text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+                  Rovnání koncovek hliníkových rámů
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="icon mt-0.5 text-blue-600 dark:text-blue-400" aria-hidden="true"><use href="/icons.svg#check"></use></svg>
+                  Opravy stržených závitů
+                </li>
+              </ul>
+              <p class="mt-4 text-xs text-neutral-500 dark:text-neutral-500">
+                Seznam servisních prací není konečný a bude se nadále rozšiřovat dle možností cyklodílny.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Downloads -->
+        <section id="ke-stazeni" class="scroll-mt-36 md:scroll-mt-24">
+          <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Ke stažení</h2>
+          <div class="mt-6">
+            <a class="flex max-w-md items-center gap-4 rounded-2xl border border-neutral-200 bg-white p-5 shadow-sm transition-colors hover:border-blue-300 dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-blue-500/50"
+              href="https://cyklojansky.cz/download/seznam-náhradního-spotřebního-materiálu.zip" download>
+              <span class="flex h-12 w-12 flex-none items-center justify-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-400">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  class="h-6 w-6">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                  <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                </svg>
+              </span>
+              <div class="flex-1">
+                <h3 class="text-sm font-semibold text-neutral-900 dark:text-neutral-100">Nabídka náhradního spotřebního materiálu</h3>
+                <p class="text-xs text-neutral-500 dark:text-neutral-500">seznam-náhradního-spotřebního-materiálu.zip</p>
+              </div>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="h-5 w-5 flex-none text-neutral-400 dark:text-neutral-600">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </section>
+
+      </div>
     </main>
 
-    <footer class="bg-muted border-t py-6">
-      <div
-        class="text-muted-foreground container mx-auto max-w-5xl flex-col justify-center gap-5 px-4 text-center text-sm md:flex md:flex-row md:items-center">
-        <p>© 2025 Cyklo Janský</p>
-        <p>IČ: 46472096</p>
+    <footer class="border-t border-neutral-200 bg-neutral-50 pt-8 pb-4 dark:border-neutral-800 dark:bg-neutral-900">
+      <nav class="mx-auto mb-5 flex max-w-5xl flex-wrap items-center justify-center gap-x-6 gap-y-2 px-4 text-sm text-neutral-600 dark:text-neutral-300">
+        <button type="button" id="cookies" class="hover:text-blue-600 hover:underline dark:hover:text-blue-400">Nastavení cookies</button>
+      </nav>
+      <div class="mx-auto max-w-5xl space-y-1 px-4 text-center text-xs text-neutral-500 dark:text-neutral-400">
+        <p>© <span id="current-year">2026</span> Petr Janský - Cyklo Janský, IČ: 46472096</p>
         <p>Fyzická osoba zapsaná v živnostenském rejstříku.</p>
       </div>
+      <p class="mt-4 text-center text-xs text-neutral-400 dark:text-neutral-500">
+        Web vytvořil
+        <a href="https://c2coder.eu" target="_blank" rel="noopener"
+          class="text-neutral-500 hover:text-blue-600 hover:underline dark:text-neutral-400 dark:hover:text-blue-400">C2Coder</a>
+      </p>
     </footer>
+
   </div>
+  <div id="consent" hidden role="dialog" aria-label="Souhlas s cookies"
+    class="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-2xl border border-neutral-200 bg-white p-4 shadow-lg dark:border-neutral-700 dark:bg-neutral-900">
+    <p class="text-sm text-neutral-700 dark:text-neutral-300">
+      Se souhlasem používáme analytické cookies Google Analytics, abychom viděli, jak se web používá.
+    </p>
+    <div class="mt-3 grid grid-cols-2 gap-3">
+      <button type="button" id="consent_no" class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-semibold text-neutral-800 hover:border-blue-600 dark:border-neutral-600 dark:text-neutral-100 dark:hover:border-blue-400">Odmítnout</button>
+      <button type="button" id="consent_yes" class="rounded-full border border-neutral-300 px-4 py-2 text-sm font-semibold text-neutral-800 hover:border-blue-600 dark:border-neutral-600 dark:text-neutral-100 dark:hover:border-blue-400">Přijmout</button>
+    </div>
+  </div>
+  <script src="/analytics.js" defer></script>
+
 </body>
 
 </html>
