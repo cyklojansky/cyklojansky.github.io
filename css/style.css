@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/inter-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 .header-row1 {
   transition: padding 0.2s ease;
 }
@@ -18,4 +36,66 @@
 #site-header.is-scrolled .site-logo {
   height: 2.25rem;
   width: 2.25rem;
+}
+
+@layer components {
+  .icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    vertical-align: -0.125em;
+  }
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.legal h1 {
+  @apply text-3xl font-bold tracking-tight;
+}
+
+.legal h2 {
+  @apply mt-10 scroll-mt-6 text-xl font-semibold;
+}
+
+.legal h3 {
+  @apply mt-6 font-semibold;
+}
+
+.legal p,
+.legal ul,
+.legal ol,
+.legal table {
+  @apply mt-3 text-neutral-700 dark:text-neutral-300;
+}
+
+.legal ul {
+  @apply list-disc pl-6;
+}
+
+.legal ol {
+  @apply list-decimal pl-6;
+}
+
+.legal li {
+  @apply mt-1;
+}
+
+.legal a {
+  @apply text-blue-600 underline dark:text-blue-400;
+}
+
+.legal table {
+  @apply w-full text-left text-sm;
+}
+
+.legal th,
+.legal td {
+  @apply border border-neutral-200 p-2 align-top dark:border-neutral-700;
+}
+
+.legal .table-wrap {
+  @apply overflow-x-auto;
 }
